@@ -1,0 +1,338 @@
+/* =========================
+   GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    background-color: #3a4764;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    transition: 0.3s;
+}
+
+/* =========================
+   CALCULATOR CONTAINER
+========================= */
+
+.calculator-container {
+
+    width: 100%;
+    max-width: 500px;
+}
+
+/* =========================
+   TOP SECTION
+========================= */
+
+.top-section {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: white;
+
+    margin-bottom: 20px;
+}
+
+/* =========================
+   CONTROLS
+========================= */
+
+.controls {
+
+    display: flex;
+
+    gap: 10px;
+}
+
+.controls select {
+
+    padding: 8px;
+
+    border-radius: 5px;
+
+    border: none;
+
+    cursor: pointer;
+
+    font-weight: bold;
+}
+
+/* =========================
+   DISPLAY
+========================= */
+
+.display {
+
+    background-color: #182034;
+
+    color: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    text-align: right;
+
+    font-size: 3rem;
+
+    margin-bottom: 20px;
+
+    overflow-x: auto;
+}
+
+/* =========================
+   BUTTON GRID
+========================= */
+
+.buttons {
+
+    background-color: #232c43;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 15px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+
+    border: none;
+
+    border-radius: 10px;
+
+    padding: 18px;
+
+    font-size: 1.5rem;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    background-color: #eae3dc;
+
+    transition: 0.2s;
+}
+
+.btn:hover {
+
+    opacity: 0.8;
+
+    transform: scale(1.03);
+}
+
+/* =========================
+   SPECIAL BUTTONS
+========================= */
+
+.special,
+.reset {
+
+    background-color: #647299;
+
+    color: white;
+}
+
+/* =========================
+   EQUAL BUTTON
+========================= */
+
+.equal {
+
+    background-color: #d03f2f;
+
+    color: white;
+}
+
+/* =========================
+   LARGE BUTTONS
+========================= */
+
+.reset,
+.equal {
+
+    grid-column: span 2;
+}
+
+/* =========================
+   THEME 1
+========================= */
+
+body.theme1 {
+
+    background-color: #3a4764;
+}
+
+/* =========================
+   THEME 2
+========================= */
+
+body.theme2 {
+
+    background-color: #1b1b1b;
+}
+
+body.theme2 .display {
+
+    background-color: #000;
+}
+
+body.theme2 .buttons {
+
+    background-color: #2a2a2a;
+}
+
+body.theme2 .btn {
+
+    background-color: #444;
+
+    color: white;
+}
+
+/* =========================
+   THEME 3
+========================= */
+
+body.theme3 {
+
+    background-color: #f4f4f4;
+}
+
+body.theme3 .top-section {
+
+    color: black;
+}
+
+body.theme3 .display {
+
+    background-color: white;
+
+    color: black;
+}
+
+body.theme3 .buttons {
+
+    background-color: #d9d9d9;
+}
+
+body.theme3 .btn {
+
+    background-color: white;
+
+    color: black;
+}
+
+/* =========================
+   MOBILE LAYOUT
+========================= */
+
+body.mobile-layout .calculator-container {
+
+    max-width: 320px;
+}
+
+body.mobile-layout .display {
+
+    font-size: 2rem;
+}
+
+body.mobile-layout .btn {
+
+    font-size: 1rem;
+
+    padding: 14px;
+}
+
+/* =========================
+   TABLET DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .display {
+
+        font-size: 2.5rem;
+    }
+
+    .btn {
+
+        font-size: 1.3rem;
+    }
+}
+
+/* =========================
+   MOBILE DESIGN
+========================= */
+
+@media (max-width: 500px) {
+
+    .display {
+
+        font-size: 2rem;
+
+        padding: 20px;
+    }
+
+    .buttons {
+
+        gap: 10px;
+    }
+
+    .btn {
+
+        font-size: 1rem;
+
+        padding: 15px;
+    }
+
+    .top-section {
+
+        flex-direction: column;
+
+        gap: 15px;
+    }
+}
+
+/* =========================
+   SMALL PHONES
+========================= */
+
+@media (max-width: 350px) {
+
+    .display {
+
+        font-size: 1.5rem;
+    }
+
+    .btn {
+
+        font-size: 0.9rem;
+
+        padding: 12px;
+    }
+}

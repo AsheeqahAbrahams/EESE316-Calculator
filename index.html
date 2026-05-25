@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive Calculator</title>
+
+    <!-- CSS LINK -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body class="theme1">
+
+    <div class="calculator-container">
+
+        <!-- TOP SECTION -->
+        <div class="top-section">
+
+            <h1>calc</h1>
+
+            <div class="controls">
+
+                <!-- THEME SWITCHER -->
+                <select id="themeSelector" onchange="changeTheme()">
+
+                    <option value="theme1">Blue Theme</option>
+
+                    <option value="theme2">Dark Theme</option>
+
+                    <option value="theme3">Light Theme</option>
+
+                </select>
+
+                <!-- LAYOUT SWITCHER -->
+                <select id="layoutSelector" onchange="changeLayout()">
+
+                    <option value="desktop">Desktop View</option>
+
+                    <option value="mobile">Mobile View</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <!-- DISPLAY -->
+        <div class="display" id="display">
+            0
+        </div>
+
+        <!-- BUTTONS -->
+        <div class="buttons">
+
+            <button class="btn" onclick="appendNumber('7')">7</button>
+            <button class="btn" onclick="appendNumber('8')">8</button>
+            <button class="btn" onclick="appendNumber('9')">9</button>
+            <button class="btn special" onclick="deleteLast()">DEL</button>
+
+            <button class="btn" onclick="appendNumber('4')">4</button>
+            <button class="btn" onclick="appendNumber('5')">5</button>
+            <button class="btn" onclick="appendNumber('6')">6</button>
+            <button class="btn" onclick="appendOperator('+')">+</button>
+
+            <button class="btn" onclick="appendNumber('1')">1</button>
+            <button class="btn" onclick="appendNumber('2')">2</button>
+            <button class="btn" onclick="appendNumber('3')">3</button>
+            <button class="btn" onclick="appendOperator('-')">-</button>
+
+            <button class="btn" onclick="appendNumber('.')">.</button>
+            <button class="btn" onclick="appendNumber('0')">0</button>
+            <button class="btn" onclick="appendOperator('/')">/</button>
+            <button class="btn" onclick="appendOperator('*')">×</button>
+
+            <button class="btn" onclick="percentage()">%</button>
+            <button class="btn" onclick="squareRoot()">√</button>
+            <button class="btn" onclick="power()">x²</button>
+            <button class="btn" onclick="toggleSign()">±</button>
+
+            <button class="btn reset" onclick="clearDisplay()">RESET</button>
+
+            <button class="btn equal" onclick="calculate()">=</button>
+
+        </div>
+
+    </div>
+
+    <!-- JAVASCRIPT LINK -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
